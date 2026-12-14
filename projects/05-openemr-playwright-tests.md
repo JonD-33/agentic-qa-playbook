@@ -244,7 +244,8 @@ the failing runs have in common and what you think the cause is, with evidence f
 
 ## Step 11: Record defects and lock them in · Your decision
 
-For each confirmed defect:
+For each confirmed defect (the [defect report template](../templates/defect-report.md) has the
+fields and a severity guide):
 
 **Ask the agent:**
 

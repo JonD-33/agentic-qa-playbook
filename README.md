@@ -84,6 +84,7 @@ Copy these into a new project and fill them in:
 - [Step prompt](templates/step-prompt.md): the shape of a good single-step request.
 - [Review checklist](templates/review-checklist.md): what to look at before you accept a change.
 - [Decision log](templates/decision-log.md): where you record what you decided and why.
+- [Defect report](templates/defect-report.md): how to write up a bug you found, with a severity guide.
 
 ## Ground rules used throughout
 
